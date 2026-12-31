@@ -1,1 +1,7 @@
-added js file 
+added js file
+
+function test() {
+    console.log("test");
+}
+
+test();
